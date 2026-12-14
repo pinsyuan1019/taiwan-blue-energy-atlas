@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-09T10:20:50Z",
+  "generated_at": "2026-12-14T18:00:24Z",
   "display_note": "數據由官方 CSV 自動整理；空間圖示仍為議題導覽，不代表工程邊界。",
   "latest_month": {
-    "period": "2026-09",
+    "period": "2026-10",
     "unit": "GWh",
-    "total": 25382.205516342,
-    "pumped_hydro": 226.166,
-    "thermal": 21484.749273466,
-    "coal": 7597.018120485,
-    "oil": 277.429616127,
-    "gas": 13610.301536854,
+    "total": 25213.282979666,
+    "pumped_hydro": 246.91,
+    "thermal": 21228.056648465,
+    "coal": 8631.94270497,
+    "oil": 226.607355939,
+    "gas": 12369.506587556,
     "nuclear": 0.0,
-    "renewable_total": 3671.290242876,
-    "conventional_hydro": 501.57934,
-    "geothermal": 2.47874,
-    "solar": 1634.12272335,
-    "wind_total": 1174.645744,
-    "biomass": 19.58728922,
-    "waste": 338.876406306
+    "renewable_total": 3738.316331201,
+    "conventional_hydro": 382.062411,
+    "geothermal": 2.46145,
+    "solar": 1621.25811967,
+    "wind_total": 1382.71057,
+    "biomass": 17.78018801,
+    "waste": 332.043592521
   },
   "latest_annual_renewable": {
     "year": 2025,
@@ -34,14 +34,14 @@
     "waste": 3849.728053465
   },
   "taipower_latest": {
-    "period": "2026-09",
+    "period": "2026-10",
     "unit": "GWh",
     "station_count": 65,
     "generation_by_energy_type": {
-      "地熱/Geothermal": 0.197554,
-      "太陽能/Solar Power": 41.643816,
-      "陸域風力/Onshore Wind Power": 33.101091,
-      "離岸風力/Offshore Wind Power": 26.037311
+      "地熱/Geothermal": 0.17807,
+      "太陽能/Solar Power": 39.705179,
+      "陸域風力/Onshore Wind Power": 46.87634,
+      "離岸風力/Offshore Wind Power": 30.013586
     }
   },
   "annual_generation": [
@@ -2246,24 +2246,6 @@
   ],
   "monthly_generation": [
     {
-      "period": "2023-10",
-      "unit": "GWh",
-      "total": 24196.158892655,
-      "pumped_hydro": 269.212,
-      "thermal": 19668.681539526,
-      "coal": 9801.682689263,
-      "oil": 280.475916964,
-      "gas": 9586.522933299,
-      "nuclear": 1382.38112,
-      "renewable_total": 2875.884233129,
-      "conventional_hydro": 413.200674,
-      "geothermal": 2.922458,
-      "solar": 1229.89310827,
-      "wind_total": 919.55178839,
-      "biomass": 25.735161586,
-      "waste": 284.581042883
-    },
-    {
       "period": "2023-11",
       "unit": "GWh",
       "total": 22184.428300214,
@@ -2892,6 +2874,24 @@
       "wind_total": 1174.645744,
       "biomass": 19.58728922,
       "waste": 338.876406306
+    },
+    {
+      "period": "2026-10",
+      "unit": "GWh",
+      "total": 25213.282979666,
+      "pumped_hydro": 246.91,
+      "thermal": 21228.056648465,
+      "coal": 8631.94270497,
+      "oil": 226.607355939,
+      "gas": 12369.506587556,
+      "nuclear": 0.0,
+      "renewable_total": 3738.316331201,
+      "conventional_hydro": 382.062411,
+      "geothermal": 2.46145,
+      "solar": 1621.25811967,
+      "wind_total": 1382.71057,
+      "biomass": 17.78018801,
+      "waste": 332.043592521
     }
   ],
   "annual_renewable": [
@@ -3177,10 +3177,10 @@
       "download_url": "https://www.moeaea.gov.tw/ECW/populace/opendata/wHandOpenData_File.ashx?set_id=171",
       "frequency": "每月",
       "license": "政府資料開放授權條款－第1版",
-      "sha256": "35c18499456c2bec2c18c3dcf4582604b8c33639beef70d14b1628724e3d5771",
-      "bytes": 131677,
-      "rows": 237,
-      "latest_record": "2026-09"
+      "sha256": "35e319f940f58196ae28b4ee04985869136b197842c5185672bd951cd4174638",
+      "bytes": 132252,
+      "rows": 238,
+      "latest_record": "2026-10"
     },
     {
       "id": "renewable_annual",
@@ -3201,10 +3201,10 @@
       "download_url": "https://service.taipower.com.tw/data/opendata/apply/file/d693001/001.csv",
       "frequency": "每月",
       "license": "政府資料開放授權條款－第1版",
-      "sha256": "0aa103cd28d79f94e007b36082485d71f0d2ca46d6a7e566a954b358f01109fa",
-      "bytes": 199004,
-      "rows": 2106,
-      "latest_record": "2026-09"
+      "sha256": "1cd7437234d5cc70107fa6b731b7869ad5d79511324f2c696c311575b295677a",
+      "bytes": 200827,
+      "rows": 2171,
+      "latest_record": "2026-10"
     },
     {
       "id": "township_sales_2025",
@@ -3225,7 +3225,7 @@
       {
         "name": "monthly_record_count",
         "status": "passed",
-        "detail": "237 monthly rows"
+        "detail": "238 monthly rows"
       },
       {
         "name": "annual_record_count",
@@ -3235,7 +3235,7 @@
       {
         "name": "monthly_freshness",
         "status": "passed",
-        "detail": "latest 2026-09"
+        "detail": "latest 2026-10"
       },
       {
         "name": "monthly_total_reconciles",
@@ -3260,7 +3260,7 @@
       {
         "name": "taipower_latest_period",
         "status": "passed",
-        "detail": "latest 2026-09"
+        "detail": "latest 2026-10"
       },
       {
         "name": "county_count",

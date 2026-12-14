@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T10:20:50Z",
+  "generated_at": "2026-12-14T18:00:24Z",
   "sources": [
     {
       "id": "generation_monthly",
@@ -8,10 +8,10 @@
       "download_url": "https://www.moeaea.gov.tw/ECW/populace/opendata/wHandOpenData_File.ashx?set_id=171",
       "frequency": "每月",
       "license": "政府資料開放授權條款－第1版",
-      "sha256": "35c18499456c2bec2c18c3dcf4582604b8c33639beef70d14b1628724e3d5771",
-      "bytes": 131677,
-      "rows": 237,
-      "latest_record": "2026-09"
+      "sha256": "35e319f940f58196ae28b4ee04985869136b197842c5185672bd951cd4174638",
+      "bytes": 132252,
+      "rows": 238,
+      "latest_record": "2026-10"
     },
     {
       "id": "renewable_annual",
@@ -32,10 +32,10 @@
       "download_url": "https://service.taipower.com.tw/data/opendata/apply/file/d693001/001.csv",
       "frequency": "每月",
       "license": "政府資料開放授權條款－第1版",
-      "sha256": "0aa103cd28d79f94e007b36082485d71f0d2ca46d6a7e566a954b358f01109fa",
-      "bytes": 199004,
-      "rows": 2106,
-      "latest_record": "2026-09"
+      "sha256": "1cd7437234d5cc70107fa6b731b7869ad5d79511324f2c696c311575b295677a",
+      "bytes": 200827,
+      "rows": 2171,
+      "latest_record": "2026-10"
     },
     {
       "id": "township_sales_2025",

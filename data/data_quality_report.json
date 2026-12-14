@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-09T10:20:50Z",
+  "generated_at": "2026-12-14T18:00:24Z",
   "status": "passed",
   "checks": [
     {
       "name": "monthly_record_count",
       "status": "passed",
-      "detail": "237 monthly rows"
+      "detail": "238 monthly rows"
     },
     {
       "name": "annual_record_count",
@@ -15,7 +15,7 @@
     {
       "name": "monthly_freshness",
       "status": "passed",
-      "detail": "latest 2026-09"
+      "detail": "latest 2026-10"
     },
     {
       "name": "monthly_total_reconciles",
@@ -40,7 +40,7 @@
     {
       "name": "taipower_latest_period",
       "status": "passed",
-      "detail": "latest 2026-09"
+      "detail": "latest 2026-10"
     },
     {
       "name": "county_count",
@@ -68,6 +68,6 @@
       "detail": "4416 monthly district rows"
     }
   ],
-  "parquet_rows": 5635,
+  "parquet_rows": 5714,
   "d1_records": 734
 }
