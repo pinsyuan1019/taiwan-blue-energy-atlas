@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:00:24Z",
+  "generated_at": "2026-12-21T09:40:14Z",
   "sources": [
     {
       "id": "generation_monthly",
@@ -32,10 +32,10 @@
       "download_url": "https://service.taipower.com.tw/data/opendata/apply/file/d693001/001.csv",
       "frequency": "每月",
       "license": "政府資料開放授權條款－第1版",
-      "sha256": "1cd7437234d5cc70107fa6b731b7869ad5d79511324f2c696c311575b295677a",
-      "bytes": 200827,
-      "rows": 2171,
-      "latest_record": "2026-10"
+      "sha256": "54c6dd9e8ba6697e22ca171cb2244b0933792067b6113cabdcc3eb7582f76061",
+      "bytes": 218073,
+      "rows": 2236,
+      "latest_record": "2026-11"
     },
     {
       "id": "township_sales_2025",

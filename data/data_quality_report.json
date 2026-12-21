@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:00:24Z",
+  "generated_at": "2026-12-21T09:40:14Z",
   "status": "passed",
   "checks": [
     {
@@ -40,7 +40,7 @@
     {
       "name": "taipower_latest_period",
       "status": "passed",
-      "detail": "latest 2026-10"
+      "detail": "latest 2026-11"
     },
     {
       "name": "county_count",
@@ -68,6 +68,6 @@
       "detail": "4416 monthly district rows"
     }
   ],
-  "parquet_rows": 5714,
+  "parquet_rows": 5779,
   "d1_records": 734
 }
